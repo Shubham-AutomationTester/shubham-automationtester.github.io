@@ -2,9 +2,9 @@
       const scopeData = {
         design: {
           title: "Playwright Automation & API Validation",
-          summary: "End-to-end UI and API test architecture engineered for reliability, parallel execution, and rapid CI/CD release verification.",
+          summary: "Developed and maintained automated test scripts using Playwright suites (JS/TS/Python) with Page Object Models, network interception, and REST/JSON schema & latency SLA verification.",
           points: [
-            "Developed and maintained automated test scripts using Playwright suites (JS/TS/Python) with Page Object Models, network interception, and REST/JSON schema & latency SLA verification.",
+            "Parallelized Playwright suites across JS, TypeScript, and Python with maintainable Page Object Models.",
             "Network interception, mock verification, and deterministic wait strategies to eliminate flaky tests.",
             "REST/JSON schema validation, authentication flows, status code checks, and API latency SLA assertions."
           ]
@@ -392,12 +392,12 @@
             }
 
             statusEl.style.color = "#0f766e";
-            statusEl.textContent = "Mail sent successfully to kaushiksharma30@gmail.com with all your filled details! ";
+            statusEl.textContent = "Mail sent successfully to kaushiksharma30@gmail.com with all your filled details! (First time par Gmail mein FormSubmit activation mail aayega to use confirm kar lein.)";
             form.reset();
           } catch (err) {
             console.error("Direct requirement send failed:", err);
             statusEl.style.color = "#b91c1c";
-            statusEl.textContent = "Direct send mein error aaya (" + err.message + "). Alternatively, you can click "Open Mail App" to send an email.";
+            statusEl.textContent = "Direct send mein error aaya (" + err.message + "). Aap 'Open Mail App' par click karke bhi mail bhej sakte hain.";
           } finally {
             if (sendReqBtn) {
               sendReqBtn.disabled = false;
