@@ -2,9 +2,9 @@
       const scopeData = {
         design: {
           title: "Playwright Automation & API Validation",
-          summary: "Developed and maintained automated test scripts using Playwright suites (JS/TS/Python) with Page Object Models, network interception, and REST/JSON schema & latency SLA verification.",
+          summary: "End-to-end UI and API test architecture engineered for reliability, parallel execution, and rapid CI/CD release verification.",
           points: [
-            "Parallelized Playwright suites across JS, TypeScript, and Python with maintainable Page Object Models.",
+            "Developed and maintained automated test scripts using Playwright suites (JS/TS/Python) with Page Object Models, network interception, and REST/JSON schema & latency SLA verification.",
             "Network interception, mock verification, and deterministic wait strategies to eliminate flaky tests.",
             "REST/JSON schema validation, authentication flows, status code checks, and API latency SLA assertions."
           ]
