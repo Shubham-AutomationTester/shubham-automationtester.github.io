@@ -392,12 +392,12 @@
             }
 
             statusEl.style.color = "#0f766e";
-            statusEl.textContent = "Mail sent successfully to kaushiksharma30@gmail.com with all your filled details! (First time par Gmail mein FormSubmit activation mail aayega to use confirm kar lein.)";
+            statusEl.textContent = "Mail sent successfully to Shubham Sharma with all your filled details!";
             form.reset();
           } catch (err) {
             console.error("Direct requirement send failed:", err);
             statusEl.style.color = "#b91c1c";
-            statusEl.textContent = "Direct send mein error aaya (" + err.message + "). Aap 'Open Mail App' par click karke bhi mail bhej sakte hain.";
+            statusEl.textContent = "Direct send mein error aaya (" + err.message + "). Alternatively, you can click "Open Mail App" to send an email.";
           } finally {
             if (sendReqBtn) {
               sendReqBtn.disabled = false;
