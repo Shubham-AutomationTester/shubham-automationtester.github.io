@@ -423,7 +423,7 @@
             const blobUrl = URL.createObjectURL(blob);
             const tempA = document.createElement("a");
             tempA.href = blobUrl;
-            tempA.download = link.getAttribute("download") || "Shubham-Sharma-Resume.pdf";
+            tempA.download = link.getAttribute("download") || "Shubham_Sharma_Resume_Updated.pdf";
             document.body.appendChild(tempA);
             tempA.click();
             tempA.remove();
